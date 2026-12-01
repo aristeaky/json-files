@@ -22,7 +22,7 @@
       "allowRefund" : true,
       "allowKeyEntry" : true,
       "allowMoto" : true,
-	  "acqTheme" : "dark"
+	  "acqTheme" : "possible"
     }, {
       "acqIndetifier" : "026",
       "acqName" : "WORLDLINE",

@@ -124,13 +124,13 @@
     "asfalistikosgoneasEnabled" : true,
     "asfalistikosgoneasForceOnline" : false,
     "sklavenitisPrepaidEnabled" : true
-  },
+    },
   "ecrSettings" : {
     "ecrSystem" : true,
     "ecrSystemDefaultPort" : 4000,
     "ecrSystemMode" : 0,
     "ecrSystemProtocol" : 0,
-    "ecrVendor" : "2",
+    "ecrVendor" : "1",
     "supportBonusPoolBlock" : false
   },
   "billPayment" : {

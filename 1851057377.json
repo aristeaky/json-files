@@ -69,7 +69,7 @@
     "localSaleEnabled" : false,
     "isManualAcquirerSelection" : true,
     "preAuthEnabled" : true,
-    "unattendedMode" : false,
+    "unattendedMode" : true,
     "slaveDeviceEnabled" : false,
     "mdbManagerEnabled" : false,
     "mdbCreditsAvailable" : 0,
@@ -128,9 +128,9 @@
   "ecrSettings" : {
     "ecrSystem" : true,
     "ecrSystemDefaultPort" : 4000,
-    "ecrSystemMode" : 1,
+    "ecrSystemMode" : 0,
     "ecrSystemProtocol" : 0,
-    "ecrVendor" : "0",
+    "ecrVendor" : "2",
     "supportBonusPoolBlock" : false
   },
   "billPayment" : {
